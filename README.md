@@ -261,4 +261,3 @@ Currently learning and building projects in:
 ````
 
 
-Then your GitHub repository will immediately have a proper project description instead of just a collection of code files.
